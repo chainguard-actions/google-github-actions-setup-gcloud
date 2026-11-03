@@ -4,8 +4,13 @@
   "version": "v3.0.1",
   "commit_sha": "aa5489c8933f4cc7a4f7d45035b3b1440c9c10db",
   "url": "https://github.com/google-github-actions/setup-gcloud",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/google-github-actions/setup-gcloud/v3.0.1/sha256-a313852b45c5675f394cfd82e68ca6e73db75aa21ddc8c353c929ac32736b01e.tar.gz",
+    "sha256": "a313852b45c5675f394cfd82e68ca6e73db75aa21ddc8c353c929ac32736b01e",
+    "size_bytes": 410613
+  }
 }
